@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Amir Ahmad — Civil Engineer | Engineering Software Developer</title>
+  <desc id="desc">A minimal dark green and gold profile banner.</desc>
+  <rect width="1200" height="260" rx="18" fill="#0B1512"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#047857" stroke-width="2"/>
+  <path d="M70 190 L160 80 L250 190 M110 142 H210 M160 80 V205" fill="none" stroke="#D4AF37" stroke-width="4" opacity=".8"/>
+  <text x="310" y="118" fill="#E8F5EC" font-family="Arial, sans-serif" font-size="48" font-weight="700">Amir Ahmad</text>
+  <text x="312" y="166" fill="#D4AF37" font-family="Arial, sans-serif" font-size="25">Civil Engineer  |  Engineering Software Developer</text>
+  <text x="312" y="207" fill="#A7BDB2" font-family="Arial, sans-serif" font-size="18">Structural · Geotechnical · Engineering Software</text>
+</svg>
