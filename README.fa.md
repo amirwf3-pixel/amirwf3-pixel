@@ -47,6 +47,8 @@
 | [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | برنامه‌ریزی معماری و CAD | پیاده‌سازی توسعه‌یافته V1.2 در [PR شماره ۱](https://github.com/amirwf3-pixel/archgenius/pull/1) قرار دارد؛ ادغام در شاخه اصلی به رفع تعارض‌ها وابسته است |
 | [CostGenius](https://github.com/amirwf3-pixel/costgenius) | متره و برآورد | پیاده‌سازی گسترده در [PR شماره ۱](https://github.com/amirwf3-pixel/costgenius/pull/1) پیشنهاد شده؛ شاخه اصلی هنوز نسخه پایه است و PR به اصلاح CI و ادغام نیاز دارد |
 
+مخزن قدیمی [CivilGenius-](https://github.com/amirwf3-pixel/CivilGenius-) آرشیو شده و صرفاً برای سابقه نگهداری می‌شود؛ توسعه به مخزن [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) منتقل شده است.
+
 ### پروژه‌های فنی و مستقل
 
 - [ElCentro](https://github.com/amirwf3-pixel/ElCentro) — پیاده‌سازی MATLAB طیف پاسخ الاستیک سه‌گانه برای مؤلفه شمالی–جنوبی رکورد ال‌سنترو ۱۹۴۰ با روش نیگام–جنینگز. شتاب‌نگاشت متعلق به منبع ثالث است و بازتوزیع نمی‌شود.
