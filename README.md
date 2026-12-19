@@ -42,8 +42,8 @@ I treat engineering software as an auditable workflow—not simply a calculator.
 | [StrataLab](https://github.com/amirwf3-pixel/StrataLab) · [Static showcase](https://amirwf3-pixel.github.io/StrataLab/) | Geotechnical laboratory calculations | Deterministic CLI and optional local web interface for three laboratory procedures; public showcase is presentation-only |
 | [BeamGenius](https://github.com/amirwf3-pixel/BeamGenius) | Reinforced-concrete beam design | Active development; deterministic and auditable beam-design workflows |
 | [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) | Structural engineering portfolio | Persian RTL conceptual workflows for eight concrete elements; estimate-level, not certified design |
-| [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | Architectural planning and CAD | Expanded V1.2 implementation is in [PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); integration into `main` is pending conflict resolution |
-| [CostGenius](https://github.com/amirwf3-pixel/costgenius) | Quantity takeoff and cost estimation | Substantial implementation is proposed in [PR #1](https://github.com/amirwf3-pixel/costgenius/pull/1); `main` is still the earlier foundation and the PR needs CI/integration work |
+| [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | Architectural planning and CAD | Expanded implementation is in [draft PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); the branch conflicts with `main` and is not ready to merge |
+| [CostGenius](https://github.com/amirwf3-pixel/costgenius) | Quantity takeoff and cost estimation | Implementation candidate is in [draft PR #1](https://github.com/amirwf3-pixel/costgenius/pull/1); `main` remains the stable foundation while CI and branch integration are unresolved |
 
 The earlier [CivilGenius-](https://github.com/amirwf3-pixel/CivilGenius-) repository is archived and retained for history; development has moved to [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius).
 
