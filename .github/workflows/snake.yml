@@ -4,6 +4,14 @@ on:
   workflow_dispatch:
   push: { branches: [main] }
 
+# Serialize force-pushes to the generated output branch.
+concurrency:
+  group: contribution-snake-output
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
