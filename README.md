@@ -2,6 +2,8 @@
 
 <img src="./assets/header.svg" alt="Amir Ahmad — Civil Engineer and Engineering Software Developer" width="100%" />
 
+[![Profile quality](https://github.com/amirwf3-pixel/amirwf3-pixel/actions/workflows/profile-quality.yml/badge.svg)](https://github.com/amirwf3-pixel/amirwf3-pixel/actions/workflows/profile-quality.yml)
+
 [فارسی](README.fa.md) · **English**
 
 [Email](mailto:amir.wf3@gmail.com) · [Telegram](https://t.me/shoorikenn) · [Repositories](https://github.com/amirwf3-pixel?tab=repositories)
@@ -17,6 +19,18 @@ I am a **civil engineer** interested in building practical, transparent software
 - Geotechnical laboratory workflows
 - Engineering automation and CAD-related tooling
 - Testable, reproducible software
+
+## Engineering approach
+
+I treat engineering software as an auditable workflow—not just a calculator.
+
+| Principle | What it means in practice |
+| --- | --- |
+| Deterministic results | Same validated inputs produce the same outputs |
+| Traceability | Assumptions, units, and calculation steps remain inspectable |
+| Verification | Tests and reference examples challenge implementation behavior |
+| Honest boundaries | Limitations and unverified cases are stated, not hidden |
+| Reproducibility | Clear setup instructions and versioned changes |
 
 ## Selected projects
 
