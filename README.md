@@ -1,61 +1,65 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Amir Ahmad — Civil Engineer and Engineering Software Developer" width="100%" />
+<img src="./assets/header.svg" alt="Amir Ahmad — Civil Engineering Graduate Student and Engineering Software Developer" width="100%" />
 
 [![Profile quality](https://github.com/amirwf3-pixel/amirwf3-pixel/actions/workflows/profile-quality.yml/badge.svg)](https://github.com/amirwf3-pixel/amirwf3-pixel/actions/workflows/profile-quality.yml)
 
 [فارسی](README.fa.md) · **English**
 
-[Email](mailto:amir.wf3@gmail.com) · [Telegram](https://t.me/shoorikenn) · [Repositories](https://github.com/amirwf3-pixel?tab=repositories)
+[Email](mailto:amir.wf3@gmail.com) · [Telegram](https://t.me/shoorikenn) · [All repositories](https://github.com/amirwf3-pixel?tab=repositories)
 
 </div>
 
 ## About
 
-I am a **civil engineer** interested in building practical, transparent software for engineering workflows. My work combines civil and structural engineering with software development, with an emphasis on deterministic calculations, traceable outputs, and clear technical documentation.
+I am a **Civil Engineering M.Sc. student** interested in building practical, transparent software for engineering workflows. My work connects civil and structural engineering with software development, with an emphasis on deterministic computation, traceable outputs, reproducible tests, and clear technical documentation.
 
-**Areas of focus**
-- Structural engineering tools and calculation workflows
-- Geotechnical laboratory workflows
-- Engineering automation and CAD-related tooling
-- Testable, reproducible software
+### Areas of focus
+
+- Structural and earthquake engineering workflows
+- Geotechnical laboratory calculations
+- Architectural geometry, CAD automation, and quantity takeoff
+- Engineering software quality, verification, and reproducibility
 
 ## Engineering approach
 
-I treat engineering software as an auditable workflow—not just a calculator.
+I treat engineering software as an auditable workflow—not simply a calculator.
 
-| Principle | What it means in practice |
+| Principle | Practice |
 | --- | --- |
-| Deterministic results | Same validated inputs produce the same outputs |
-| Traceability | Assumptions, units, and calculation steps remain inspectable |
-| Verification | Tests and reference examples challenge implementation behavior |
-| Honest boundaries | Limitations and unverified cases are stated, not hidden |
-| Reproducibility | Clear setup instructions and versioned changes |
+| Determinism | Identical validated inputs should produce reproducible outputs |
+| Traceability | Units, assumptions, sources, and calculation steps remain inspectable |
+| Verification | Tests and reference cases challenge implementation behavior |
+| Honest scope | Unverified rules and limitations are stated explicitly |
+| Reproducibility | Setup, releases, and changes are documented |
 
-## Selected projects
+## Selected work
 
-### [archgenius](https://github.com/amirwf3-pixel/archgenius)
-An architectural planning and CAD-oriented software repository. Public project documentation is currently limited.
+### Engineering software
 
-### [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius)
-A Persian RTL engineering portfolio prototype for conceptual design workflows across eight concrete elements. Outputs are estimate-level and are not certified design documents.
+| Project | Focus | Current scope |
+| --- | --- | --- |
+| [StrataLab](https://github.com/amirwf3-pixel/StrataLab) | Geotechnical laboratory calculations | Deterministic CLI and optional web interface for water content, specific gravity, and sieve-based particle-size distribution |
+| [BeamGenius](https://github.com/amirwf3-pixel/BeamGenius) | Reinforced-concrete beam design | Active development; repository intentionally excluded from this profile-maintenance pass |
+| [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) | Structural engineering portfolio | Persian RTL conceptual workflows for eight concrete elements; estimate-level, not certified design |
+| [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | Architectural planning and CAD | Early MVP for constrained residential layouts and DXF generation |
+| [CostGenius](https://github.com/amirwf3-pixel/costgenius) | Quantity takeoff and cost estimation | Research foundation; source and data-model work precedes a calculation engine |
 
-### [ElCentro](https://github.com/amirwf3-pixel/ElCentro)
-A MATLAB implementation of the elastic tripartite response spectrum for the 1940 El Centro North–South ground-motion record, using the Nigam–Jennings method. The third-party accelerogram is not distributed in the repository.
+### Technical and independent projects
 
-### [VOIDRUNNER](https://github.com/amirwf3-pixel/VOIDRUNNER)
-A browser-based, top-down extraction roguelite built with HTML5 Canvas and JavaScript, featuring deterministic procedural generation and a zero-dependency runtime.
+- [ElCentro](https://github.com/amirwf3-pixel/ElCentro) — MATLAB implementation of the elastic tripartite response spectrum for the 1940 El Centro North–South record using the Nigam–Jennings method. The third-party accelerogram is not redistributed.
+- [VOIDRUNNER](https://github.com/amirwf3-pixel/VOIDRUNNER) — browser-based top-down extraction roguelite built with HTML5 Canvas and JavaScript, featuring deterministic procedural generation and a zero-dependency runtime.
 
-## Tools and languages
+## Tools and practices
 
 **Languages:** Python · TypeScript · JavaScript · MATLAB
 
-**Practices:** deterministic computation · engineering validation · automated testing · technical documentation · AI-assisted development
+**Engineering and software practices:** numerical computation · geometry and CAD · automated testing · technical writing · version control · AI-assisted development
 
 ---
 
 <div align="center">
 
-Building engineering software with an emphasis on clarity, reproducibility, and accountable results.
+Building engineering software with clarity, reproducibility, and accountable results.
 
 </div>
