@@ -45,6 +45,8 @@ I treat engineering software as an auditable workflow—not simply a calculator.
 | [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | Architectural planning and CAD | Expanded V1.2 implementation is in [PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); integration into `main` is pending conflict resolution |
 | [CostGenius](https://github.com/amirwf3-pixel/costgenius) | Quantity takeoff and cost estimation | Substantial implementation is proposed in [PR #1](https://github.com/amirwf3-pixel/costgenius/pull/1); `main` is still the earlier foundation and the PR needs CI/integration work |
 
+The earlier [CivilGenius-](https://github.com/amirwf3-pixel/CivilGenius-) repository is archived and retained for history; development has moved to [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius).
+
 ### Technical and independent projects
 
 - [ElCentro](https://github.com/amirwf3-pixel/ElCentro) — MATLAB implementation of the elastic tripartite response spectrum for the 1940 El Centro North–South record using the Nigam–Jennings method. The third-party accelerogram is not redistributed.
