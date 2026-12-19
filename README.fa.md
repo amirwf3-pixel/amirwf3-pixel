@@ -44,8 +44,8 @@
 | [StrataLab](https://github.com/amirwf3-pixel/StrataLab) · [نمایش آنلاین](https://amirwf3-pixel.github.io/StrataLab/) | آزمایشگاه ژئوتکنیک | موتور محاسبات قطعی و رابط محلی برای سه آزمایش؛ وب‌سایت عمومی صرفاً نمایشی است و محاسبه اجرا نمی‌کند |
 | [BeamGenius](https://github.com/amirwf3-pixel/BeamGenius) | طراحی تیر بتن‌آرمه | در حال توسعه؛ فرایندهای طراحی قطعی و قابل ممیزی تیر بتن‌آرمه |
 | [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) | نمونه‌کار مهندسی سازه | فرایندهای مفهومی راست‌چین برای هشت المان بتنی؛ خروجی‌ها برآوردی‌اند و طراحی تأییدشده محسوب نمی‌شوند |
-| [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | برنامه‌ریزی معماری و CAD | پیاده‌سازی توسعه‌یافته V1.2 در [PR شماره ۱](https://github.com/amirwf3-pixel/archgenius/pull/1) قرار دارد؛ ادغام در شاخه اصلی به رفع تعارض‌ها وابسته است |
-| [CostGenius](https://github.com/amirwf3-pixel/costgenius) | متره و برآورد | پیاده‌سازی گسترده در [PR شماره ۱](https://github.com/amirwf3-pixel/costgenius/pull/1) پیشنهاد شده؛ شاخه اصلی هنوز نسخه پایه است و PR به اصلاح CI و ادغام نیاز دارد |
+| [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | برنامه‌ریزی معماری و CAD | پیاده‌سازی توسعه‌یافته در [PR پیش‌نویس شماره ۱](https://github.com/amirwf3-pixel/archgenius/pull/1) قرار دارد؛ شاخه با `main` تعارض دارد و آماده ادغام نیست |
+| [CostGenius](https://github.com/amirwf3-pixel/costgenius) | متره و برآورد | نسخه اجرایی پیشنهادی در [PR پیش‌نویس شماره ۱](https://github.com/amirwf3-pixel/costgenius/pull/1) قرار دارد؛ شاخه اصلی فعلاً مبنای پایدار است و CI و ادغام هنوز نهایی نشده‌اند |
 
 مخزن قدیمی [CivilGenius-](https://github.com/amirwf3-pixel/CivilGenius-) آرشیو شده و صرفاً برای سابقه نگهداری می‌شود؛ توسعه به مخزن [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) منتقل شده است.
 
