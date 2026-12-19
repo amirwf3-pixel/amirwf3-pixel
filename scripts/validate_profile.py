@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 README_FILES = ("README.md", "README.fa.md")
 SVG_FILES = ("assets/header.svg", "assets/header-fa.svg")
-LOCAL_LINK = re.compile(r'\\]\\((?!https?://|mailto:|#)([^)]+)\\)|(?:src|href)="([^"]+)"')
+LOCAL_LINK = re.compile(r'\]\((?!https?://|mailto:|#)([^)]+)\)|(?:src|href)="([^"]+)"')
 
 
 def validate_profile(root: Path = ROOT) -> list[str]:
