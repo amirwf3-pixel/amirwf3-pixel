@@ -39,7 +39,8 @@ I treat engineering software as an auditable workflow—not simply a calculator.
 
 | Project | Focus | Current scope |
 | --- | --- | --- |
-| [GeoStability](https://github.com/amirwf3-pixel/GeoStability) · [Project site](https://amirwf3-pixel.github.io/GeoStability/) | Geotechnical slope stability | MATLAB-compatible limit-equilibrium kernels, circular slice geometry, hydrostatic pore pressure, and a documented ACADS 1(a) fixed-circle benchmark |\n| [StrataLab](https://github.com/amirwf3-pixel/StrataLab) · [Static showcase](https://amirwf3-pixel.github.io/StrataLab/) | Geotechnical laboratory calculations | Deterministic CLI and optional local web interface for three laboratory procedures; public showcase is presentation-only |
+| [GeoStability](https://github.com/amirwf3-pixel/GeoStability) · [Project site](https://amirwf3-pixel.github.io/GeoStability/) | Geotechnical slope stability | MATLAB-compatible limit-equilibrium kernels, circular slice geometry, hydrostatic pore pressure, and a documented ACADS 1(a) fixed-circle benchmark |
+| [StrataLab](https://github.com/amirwf3-pixel/StrataLab) · [Static showcase](https://amirwf3-pixel.github.io/StrataLab/) | Geotechnical laboratory calculations | Deterministic CLI and optional local web interface for three laboratory procedures; public showcase is presentation-only |
 | [BeamGenius](https://github.com/amirwf3-pixel/BeamGenius) | Reinforced-concrete beam design | Active development; deterministic and auditable beam-design workflows |
 | [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) | Structural engineering portfolio | Persian RTL conceptual workflows for eight concrete elements; estimate-level, not certified design |
 | [ArchGenius](https://github.com/amirwf3-pixel/archgenius) | Architectural planning and CAD | Expanded implementation is in [draft PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); the branch conflicts with `main` and is not ready to merge |
