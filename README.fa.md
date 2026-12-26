@@ -43,6 +43,7 @@
 | [GeoStability](https://github.com/amirwf3-pixel/GeoStability) · [وب‌سایت پروژه](https://amirwf3-pixel.github.io/GeoStability/) | پایداری شیروانی ژئوتکنیکی | تحلیل تعادل حدی، مدل‌سازی فشار آب حفره‌ای، موارد اعتبارسنجی و مقایسه مستند با مثال‌های مرجع |
 | [StrataLab](https://github.com/amirwf3-pixel/StrataLab) · [نمایش آنلاین](https://amirwf3-pixel.github.io/StrataLab/) | محاسبات آزمایشگاه ژئوتکنیک | گردش‌کارهای Python برای رطوبت، وزن مخصوص نسبی و دانه‌بندی؛ نسخه عمومی صرفاً نمایشی است |
 | [BeamGenius](https://github.com/amirwf3-pixel/BeamGenius) | طراحی تیر بتن‌آرمه | گردش‌کار نسخه ۱ بر اساس مبحث نهم مقررات ملی؛ نتایج نرم‌افزار مجوز ساخت یا جایگزین تأیید مهندس مسئول نیست |
+| [FrameGenius](https://github.com/amirwf3-pixel/framegenius) · [دموی زنده](https://amirwf3-pixel.github.io/framegenius/) | تحلیل سازه · قاب و خرپای دوبعدی | روش سختی مستقیم با مفصل انتهایی، نمودارهای N/V/M و شکل تغییرشکل؛ هسته Python و اپ وب فارسی راست‌چین با اعتبارسنجی مشترک روی بنچمارک‌های تحلیلی |
 | [ElCentro](https://github.com/amirwf3-pixel/ElCentro) | مهندسی زلزله · MATLAB | پیاده‌سازی طیف پاسخ الاستیک با روش نیگام–جنینگز؛ داده شتاب‌نگاشت متعلق به منبع ثالث است و بازتوزیع نمی‌شود |
 | [CivilGenius](https://github.com/amirwf3-pixel/CivilGenius) | گردش‌کارهای مهندسی سازه | فرایندهای مفهومی راست‌چین برای المان‌های بتنی؛ خروجی‌ها برآوردی‌اند و طراحی تأییدشده محسوب نمی‌شوند |
 | [VOIDRUNNER](https://github.com/amirwf3-pixel/VOIDRUNNER) | پروژه نرم‌افزاری مستقل | بازی دوبعدی تحت وب با HTML5 Canvas و JavaScript و تولید رویه‌ای قطعی |
