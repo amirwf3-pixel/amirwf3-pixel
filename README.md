@@ -22,6 +22,17 @@ I am a **Civil Engineering M.Sc. student** focused on building practical, transp
 - CAD-oriented geometry and quantity takeoff
 - Software testing, verification, and reproducibility
 
+### Remote project work
+
+Available for remote freelance projects involving:
+
+- Python automation, data processing, and small engineering utilities
+- Engineering calculation tools, numerical workflows, and verification scripts
+- CAD-oriented geometry, quantity takeoff, and document/report generation
+- Software QA: reproducible test cases, regression checks, and technical documentation
+
+For an inquiry, email **[amir.wf3@gmail.com](mailto:amir.wf3@gmail.com)** with the task scope, expected deliverables, relevant files or sample data, and target deadline. I will confirm feasibility and propose a defined scope before work begins.
+
 ## Engineering approach
 
 I treat engineering software as an auditable workflow—not simply a calculator.
